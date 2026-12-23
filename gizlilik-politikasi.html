@@ -33,7 +33,7 @@
 <main>
 
 <h1>Gizlilik Politikası</h1>
-<p class="meta">English Word Bank · Son güncelleme: 21 Kasım 2026</p>
+<p class="meta">English Word Bank · Son güncelleme: 23 Aralık 2026</p>
 
 <p>Bu politika, English Word Bank uygulamasını (“uygulama”) kullanırken hangi kişisel verilerinin işlendiğini, bunların neden kullanıldığını, kimlerle paylaşıldığını ve verilerin üzerindeki haklarını açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki aydınlatma metni olarak da hazırlanmıştır.</p>
 
@@ -66,6 +66,9 @@ E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a><
 <p>Kelime kutuların ve tekrar zamanları, seviye ve test geçmişin, XP'n, oyun skorların, rozetlerin, çalışma serin, çalışma süren, kelime raporların, takma adın ve seçtiğin avatar.</p>
 <p>Bu veriler her zaman telefonunda tutulur. Apple ya da Google hesabı bağladıysan ayrıca Firebase Firestore'a da kaydedilir. Misafir hesapların ilerlemesi buluta yazılmaz; hesap bağlandığında buluta aktarılır.</p>
 
+<h3>Cihaz oturumu</h3>
+<p>Apple ya da Google hesabı bağladıysan hesabın aynı anda yalnızca bir cihazda açık kalır. Bunun için Firestore'da hesabının açık olduğu cihaza ait küçük bir kayıt tutulur: rastgele oluşturulan oturum kimliği, uygulamanın telefonuna kurulumuna verilen rastgele kimlik, cihaz türü (iPhone, iPad ya da Android) ve giriş zamanı. Hesabını başka bir cihazda açarken ilerlemenin kaybolmaması için iki cihazın eşitleme isteği ve zamanı da bu kayda yazılabilir. Kurulum kimliği telefonunun seri numarası ya da reklam kimliği değildir. Misafir hesaplar için bu kayıt tutulmaz.</p>
+
 <h3>Herkese açık profil ve arkadaşlar</h3>
 <p>Hesap bağladıysan ve sıralamaya ya da arkadaş özelliğine katıldıysan diğer kullanıcılar şunları görebilir: takma adın, avatarın, seviyen, toplam XP'n, ünvanın, EWB Master durumun ve vitrine koyduğun en fazla üç rozet. Türkiye sıralamasından istediğin zaman ayrılabilirsin. Liderlik ekranındaki "İsmimi gizle" seçeneğini açarsan takma adın herkese açık profilinde tutulmaz; diğer kullanıcılar yalnızca baş harfini görür.</p>
 <p>Arkadaş özelliği için sana bir arkadaş ID'si verilir. ID'n yalnızca sana gösterilir; başkası seni ancak ID'ni paylaşırsan ekleyebilir. Arkadaşlıklar ve arkadaşlık istekleri, iki tarafın kullanıcı kimliğiyle birlikte saklanır.</p>
@@ -86,6 +89,9 @@ E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a><
   <li><strong>Firebase Analytics:</strong> uygulamanın açılması, oturum süresi ve görüntülenen ekranlar gibi kullanım olayları; tamamlanan test ve oyunlar (mod, zorluk, kazanılan XP), kazanılan rozetler, giriş yöntemi (Apple, Google ya da misafir) ve satın alma adımları (seçilen paket ve sonucu; ödeme bilgisi değil); telefon modeli, işletim sistemi, dil, IP adresinden çıkarılan ülke ve şehir düzeyinde konum, Firebase'in uygulama kurulumuna verdiği kimlik. Uygulamayı geliştirmek için toplu istatistik olarak kullanılır.</li>
   <li><strong>Firebase Crashlytics:</strong> uygulama çöktüğünde ya da bir hata olduğunda hata kaydı, hatadan önce açılan ekranlar, telefon modeli, işletim sistemi, uygulama sürümü ve kullanıcı kimliğin (Firebase'in hesabına verdiği rastgele kimlik; ad ya da e-posta değil). Hataları bulup düzeltmek ve bize yazdığında sorununu hesabında bulabilmek için kullanılır.</li>
 </ul>
+
+<h3>Uygulama doğrulaması</h3>
+<p>Sunucularımıza gelen isteklerin sahte bir yazılımdan değil, gerçek uygulamadan geldiğini anlayabilmek için Firebase App Check kullanılır. Doğrulamayı iPhone'da Apple (App Attest ya da DeviceCheck), Android'de Google (Play Integrity) yapar; bu sırada uygulamaya ve cihaza ait teknik bilgiler Apple'a ya da Google'a iletilir. Sonuç olarak üretilen kısa süreli doğrulama kodu Firebase'e gönderilen isteklere eklenir. Bu doğrulama reklam için ya da seni başka uygulamalarda izlemek için kullanılmaz.</p>
 
 <h3>Reklamlar</h3>
 <p>Premium olmayan kullanıcılara Google AdMob ile reklam gösterilir. Reklamlar ilgi alanlarına göre kişiselleştirilebilir: Google, reklamı seçmek, gösterim sayısını sınırlamak, reklamın etkisini ölçmek ve sahte tıklamaları önlemek için reklam kimliği, IP adresi, telefon ve uygulama bilgileri ile reklam etkileşimlerin gibi verileri işler. Google bu verileri diğer uygulama ve sitelerden topladığı verilerle birleştirebilir.</p>
@@ -111,6 +117,7 @@ E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a><
   <li>Sıralama, arkadaşlar ve rozetler gibi sosyal özellikleri sunmak (sözleşmenin ifası).</li>
   <li>Satın alımlarını doğrulamak ve Premium'u açmak (sözleşmenin ifası, yasal yükümlülükler).</li>
   <li>Uygunsuz isimleri ve hileli puanları önlemek, bildirimleri incelemek, uygulamayı güvenli tutmak (meşru menfaat).</li>
+  <li>Hesabının aynı anda tek cihazda açık kalmasını sağlamak ve isteklerin gerçek uygulamadan geldiğini doğrulamak (meşru menfaat).</li>
   <li>Hataları bulup düzeltmek ve uygulamanın nasıl kullanıldığını toplu olarak anlamak (meşru menfaat).</li>
   <li>Ücretsiz sürümü reklamla desteklemek ve reklamları ilgi alanlarına göre kişiselleştirmek (meşru menfaat; iPhone'da reklam kimliği yalnızca izninle kullanılır).</li>
   <li>Destek taleplerine yanıt vermek (meşru menfaat).</li>
@@ -119,8 +126,8 @@ E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a><
 <h2>5. Kimlerle paylaşıyoruz?</h2>
 <p>Verilerini satmayız. Uygulamanın çalışması ve reklam gösterimi için şu hizmet sağlayıcıları kullanırız; her biri verileri kendi gizlilik politikasına göre işler. Google AdMob, reklam verileri bölümünde anlatılan verileri reklam ortaklarıyla paylaşabilir.</p>
 <ul>
-  <li><strong>Google (Firebase Authentication, Firestore, Analytics, Crashlytics, Google ile giriş, AdMob):</strong> <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>, <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
-  <li><strong>Apple (Apple ile giriş, App Store):</strong> <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
+  <li><strong>Google (Firebase Authentication, Firestore, Analytics, Crashlytics, App Check, Play Integrity, Google ile giriş, AdMob):</strong> <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>, <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+  <li><strong>Apple (Apple ile giriş, App Store, uygulama doğrulaması):</strong> <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
   <li><strong>RevenueCat (satın alma doğrulama):</strong> <a href="https://www.revenuecat.com/privacy/">revenuecat.com/privacy</a></li>
   <li><strong>Expo (uygulama güncellemeleri):</strong> <a href="https://expo.dev/privacy">expo.dev/privacy</a></li>
 </ul>
@@ -132,8 +139,9 @@ E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a><
 
 <h2>7. Ne kadar süre saklıyoruz?</h2>
 <ul>
-  <li><strong>Hesap ve ilerleme verileri:</strong> hesabın durduğu sürece. Hesabını sildiğinde buluttaki ilerlemen, herkese açık profilin, arkadaş ID'n, arkadaşlıkların ve Firebase hesabın silinir; telefonundaki veriler de temizlenir. Apple ile giriş yaptıysan Apple izni de iptal edilir.</li>
-  <li><strong>Kullanıcı bildirimleri:</strong> incelenip sonucu sana bildirilene kadar ve sonrasında, aynı kişinin tekrar tekrar bildirilmesini önlemek için makul bir süre saklanır; istersen silinir. Hesabını silmen, gönderdiğin ya da hakkında gönderilmiş bildirimleri hemen silmez.</li>
+  <li><strong>Hesap ve ilerleme verileri:</strong> hesabın durduğu sürece. Hesabını sildiğinde buluttaki ilerlemen, herkese açık profilin, arkadaş ID'n, arkadaşlıkların ve arkadaşlık isteklerin, gerçek takma adını ve e-posta adresini tutan özel kayıt, cihaz oturumu kaydın ve Firebase hesabın silinir; telefonundaki veriler de temizlenir. Apple ile giriş yaptıysan Apple izni de iptal edilir.</li>
+  <li><strong>Cihaz oturumu kaydı:</strong> oturumunu internet bağlantın varken kapattığında ya da hesabını sildiğinde silinir; hesabını başka bir cihazda açtığında yerine yeni cihazın kaydı yazılır. Rastgele kurulum kimliği, uygulama telefonunda kurulu olduğu sürece telefonunda kalır.</li>
+  <li><strong>Kullanıcı bildirimleri ve isim yaptırımları:</strong> bildirimler ve varsa sana uygulanan isim yaptırımının kaydı, incelenip sonucu sana bildirilene kadar ve sonrasında, aynı kişinin tekrar tekrar bildirilmesini önlemek için makul bir süre saklanır; istersen silinir. Hesabını silmen, gönderdiğin ya da hakkında gönderilmiş bildirimleri ve isim yaptırımı kaydını hemen silmez.</li>
   <li><strong>Destek e-postaları:</strong> talebin çözülene kadar ve sonrasında makul bir süre; istersen silinir.</li>
   <li><strong>Satın alma kayıtları:</strong> Apple, Google ve RevenueCat, satın alma kayıtlarını kendi yasal ve mali yükümlülükleri gereği hesabın silinse de saklayabilir. RevenueCat'teki kaydının silinmesini e-postayla isteyebilirsin.</li>
   <li><strong>Analytics ve Crashlytics verileri:</strong> Google'ın belirlediği süreler boyunca; Analytics'teki kullanıcı düzeyindeki veriler en fazla 14 ay saklanır, sonrasında yalnızca toplu istatistikler kalır.</li>
@@ -147,7 +155,7 @@ E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a><
   <li>Takma adını diğer kullanıcılardan gizlemek: Liderlik ekranı &gt; Türkiye sekmesi &gt; İsmimi gizle.</li>
   <li>Türkiye sıralamasından ayrılmak ve arkadaşlarını kaldırmak: Liderlik ekranı.</li>
   <li>Kişiselleştirilmiş reklam iznini değiştirmek: 3. bölümdeki “Reklamlar” başlığına bak.</li>
-  <li>Hesabını ve tüm verilerini silmek: Ayarlar &gt; Hesap Yönetimi &gt; Hesabımı Sil.</li>
+  <li>Hesabını ve tüm verilerini silmek: Ayarlar &gt; Hesap Yönetimi &gt; Hesabımı Sil. Uygulamaya girmeden silme talebi ve ayrıntılar: <a href="destek.html#silme">Destek sayfası &gt; Hesabı silme</a>.</li>
 </ul>
 <p>Diğer talepler için <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a> adresine yazabilirsin. Talebini en geç 30 gün içinde yanıtlarız. Kişisel Verileri Koruma Kurulu'na şikâyette bulunma hakkın da vardır.</p>
 
