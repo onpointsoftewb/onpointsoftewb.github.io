@@ -33,16 +33,11 @@
 <main>
 
 <h1>Gizlilik Politikası</h1>
-<p class="meta">English Word Bank · Son güncelleme: 23 Aralık 2026</p>
+<p class="meta">English Word Bank · Son güncelleme: 27 Aralık 2026</p>
 
 <p>Bu politika, English Word Bank uygulamasını (“uygulama”) kullanırken hangi kişisel verilerinin işlendiğini, bunların neden kullanıldığını, kimlerle paylaşıldığını ve verilerin üzerindeki haklarını açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki aydınlatma metni olarak da hazırlanmıştır.</p>
 
-<h2>1. Veri sorumlusu ve iletişim</h2>
-<p>Veri sorumlusu: Ali Duman<br>
-E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a></p>
-<p>Gizlilikle ilgili her soru ve talep için bu adrese yazabilirsin. Uygulamada Ayarlar &gt; Destek &gt; Hata veya Fikir Bildir de aynı adrese açılır.</p>
-
-<h2>2. Kısaca</h2>
+<h2>1. Kısaca</h2>
 <ul>
   <li>Uygulamayı misafir olarak kullanırsan ilerlemen yalnızca telefonunda tutulur.</li>
   <li>Apple ya da Google hesabını bağlarsan ilerlemen başka bir telefonda da geri gelebilsin diye buluta (Google Firebase) kaydedilir.</li>
@@ -51,7 +46,7 @@ E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a><
   <li>Hesabını uygulamanın içinden silebilirsin: Ayarlar &gt; Hesap Yönetimi &gt; Hesabımı Sil.</li>
 </ul>
 
-<h2>3. İşlenen veriler</h2>
+<h2>2. İşlenen veriler</h2>
 
 <h3>Hesap bilgileri</h3>
 <ul>
@@ -72,7 +67,7 @@ E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a><
 <h3>Herkese açık profil ve arkadaşlar</h3>
 <p>Hesap bağladıysan ve sıralamaya ya da arkadaş özelliğine katıldıysan diğer kullanıcılar şunları görebilir: takma adın, avatarın, seviyen, toplam XP'n, ünvanın, EWB Master durumun ve vitrine koyduğun en fazla üç rozet. Türkiye sıralamasından istediğin zaman ayrılabilirsin. Liderlik ekranındaki "İsmimi gizle" seçeneğini açarsan takma adın herkese açık profilinde tutulmaz; diğer kullanıcılar yalnızca baş harfini görür.</p>
 <p>Arkadaş özelliği için sana bir arkadaş ID'si verilir. ID'n yalnızca sana gösterilir; başkası seni ancak ID'ni paylaşırsan ekleyebilir. Arkadaşlıklar ve arkadaşlık istekleri, iki tarafın kullanıcı kimliğiyle birlikte saklanır.</p>
-<p>Bir kişiyi gizlediğinde bu bilgi yalnızca telefonunda tutulur; karşı taraf öğrenmez.</p>
+<p>Bir kişiyi gizlediğinde bu bilgi telefonunda tutulur; karşı taraf öğrenmez. Arkadaşlık isteği bildirimin açıksa, gizlediğin kişilerden bildirim gelmemesi için kullanıcı kimlikleri aşağıda anlatılan bildirim kaydında da tutulur.</p>
 
 <h3>Kullanıcı bildirimleri</h3>
 <p>Bildirme yalnızca hesap bağlamış kullanıcılara açıktır ve aynı kişiyi bir kez bildirebilirsin. Bir kullanıcıyı bildirdiğinde Firestore'a senin kullanıcı kimliğin ve hesabının e-posta adresi, bildirdiğin kişinin kullanıcı kimliği ve takma adı, seçtiğin sebep ve zamanı kaydedilir. E-posta adresin yalnızca bildiriminin sonucunu sana bildirmek için kullanılır. Bu kayıtları yalnızca biz görürüz; bildirilen kişi kimin bildirdiğini göremez.</p>
@@ -103,7 +98,10 @@ E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a><
 <p>Premium'da reklam gösterilmez. Reklam verilerinin nasıl kullanıldığı için: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></p>
 
 <h3>Bildirimler</h3>
-<p>Hatırlatma ve “günün kelimesi” bildirimleri telefonunun içinde zamanlanır; bunun için sunucuya bildirim kimliği gönderilmez. Bildirimleri telefonunun ayarlarından kapatabilirsin.</p>
+<p>İzin verirsen iki tür bildirim gösteririz: günlük hatırlatma ve arkadaşlık isteği. Günlük hatırlatma telefonunun içinde oluşturulur, sunucuya bir şey gönderilmez.</p>
+<p>Apple ya da Google hesabı bağladıysan arkadaşlık isteği, uygulama kapalıyken de hemen gelebilsin diye sunucumuzdan gönderilir. Bunun için Firestore'da şu kayıt tutulur: telefonunun bildirim adresi (iPhone'da Apple'ın, Android'de Google'ın uygulamaya verdiği rastgele kimlik), cihaz türü ve gizlediğin kişilerin kullanıcı kimlikleri. Aynı istek tekrar tekrar bildirilmesin diye kimin isteğinin ne zaman bildirildiği de kaydedilir. Bu kayıtları yalnızca sunucumuz okur, diğer kullanıcılar göremez. Bildirim, isteği gönderenin görünen adıyla birlikte iPhone'da Apple, Android'de Google (Firebase Cloud Messaging) üzerinden iletilir.</p>
+<p>Bildirimleri uygulamadaki Ayarlar ekranından ya da telefonunun ayarlarından kapatabilirsin.</p>
+<p>Premium üyeysen aynı bildirim adresi, hesabını başka bir telefonda açtığında bu telefondaki son ilerlemenin kaybolmaması için de kullanılır: sunucumuz uygulamaya ekranda görünmeyen bir ileti gönderir, uygulama arka planda ilerlemeni hesabına kaydeder. Bu nedenle Premium üyelerde adres, bildirimler kapalıyken de tutulur; o durumda sana bildirim göndermek için kullanılmaz.</p>
 
 <h3>Uygulama güncellemeleri</h3>
 <p>Uygulama, açılışta yeni bir içerik güncellemesi olup olmadığını Expo (EAS Update) sunucularından kontrol eder. Bu sırada uygulama sürümü ve platform gibi teknik bilgiler iletilir.</p>
@@ -111,7 +109,7 @@ E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a><
 <h3>İşlemediğimiz veriler</h3>
 <p>Uygulama GPS konumuna, rehberine, fotoğraflarına, kamerana ya da mikrofonuna erişmez.</p>
 
-<h2>4. Verileri neden işliyoruz?</h2>
+<h2>3. Verileri neden işliyoruz?</h2>
 <ul>
   <li>Hesabını oluşturmak, giriş yapmanı sağlamak ve ilerlemeni farklı telefonlarda geri yükleyebilmek (sözleşmenin kurulması ve ifası).</li>
   <li>Sıralama, arkadaşlar ve rozetler gibi sosyal özellikleri sunmak (sözleşmenin ifası).</li>
@@ -123,52 +121,56 @@ E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a><
   <li>Destek taleplerine yanıt vermek (meşru menfaat).</li>
 </ul>
 
-<h2>5. Kimlerle paylaşıyoruz?</h2>
+<h2>4. Kimlerle paylaşıyoruz?</h2>
 <p>Verilerini satmayız. Uygulamanın çalışması ve reklam gösterimi için şu hizmet sağlayıcıları kullanırız; her biri verileri kendi gizlilik politikasına göre işler. Google AdMob, reklam verileri bölümünde anlatılan verileri reklam ortaklarıyla paylaşabilir.</p>
 <ul>
-  <li><strong>Google (Firebase Authentication, Firestore, Analytics, Crashlytics, App Check, Play Integrity, Google ile giriş, AdMob):</strong> <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>, <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
-  <li><strong>Apple (Apple ile giriş, App Store, uygulama doğrulaması):</strong> <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
+  <li><strong>Google (Firebase Authentication, Firestore, Cloud Functions, Cloud Messaging, Analytics, Crashlytics, App Check, Play Integrity, Google ile giriş, AdMob):</strong> <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>, <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+  <li><strong>Apple (Apple ile giriş, App Store, uygulama doğrulaması, bildirimlerin iletilmesi):</strong> <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
   <li><strong>RevenueCat (satın alma doğrulama):</strong> <a href="https://www.revenuecat.com/privacy/">revenuecat.com/privacy</a></li>
   <li><strong>Expo (uygulama güncellemeleri):</strong> <a href="https://expo.dev/privacy">expo.dev/privacy</a></li>
 </ul>
-<p>Herkese açık profilin, 3. bölümde anlatıldığı gibi diğer kullanıcılara görünür. Yasal bir zorunluluk olursa veriler yetkili kurumlarla paylaşılabilir.</p>
+<p>Herkese açık profilin, 2. bölümde anlatıldığı gibi diğer kullanıcılara görünür. Yasal bir zorunluluk olursa veriler yetkili kurumlarla paylaşılabilir.</p>
 
-<h2>6. Yurt dışına aktarım</h2>
-<p>Uygulama Türkiye'deki kullanıcılar için hazırlanmıştır; ancak kullandığı hizmet sağlayıcıların (Google, Apple, RevenueCat ve Expo) sunucuları Türkiye dışında, başta ABD ve Avrupa Birliği ülkelerinde bulunur. Bu nedenle 3. bölümde sayılan veriler, yalnızca 4. bölümdeki amaçlarla ve yalnızca 5. bölümdeki hizmet sağlayıcılara olmak üzere yurt dışına aktarılır.</p>
+<h2>5. Yurt dışına aktarım</h2>
+<p>Uygulama Türkiye'deki kullanıcılar için hazırlanmıştır; ancak kullandığı hizmet sağlayıcıların (Google, Apple, RevenueCat ve Expo) sunucuları Türkiye dışında, başta ABD ve Avrupa Birliği ülkelerinde bulunur. Bu nedenle 2. bölümde sayılan veriler, yalnızca 3. bölümdeki amaçlarla ve yalnızca 4. bölümdeki hizmet sağlayıcılara olmak üzere yurt dışına aktarılır.</p>
 <p>Aktarım, KVKK'nın 9. maddesinde öngörülen uygun güvencelere, özellikle bu sağlayıcıların sunduğu standart sözleşmelere ve veri koruma taahhütlerine dayanılarak yapılır. Bu güvencelerin uygulanamadığı arızi durumlarda aktarım, yalnızca açık rızanla yapılır. Hizmet sağlayıcılar verileri şifreli bağlantılarla taşır ve kendi güvenlik önlemleriyle korur.</p>
 
-<h2>7. Ne kadar süre saklıyoruz?</h2>
+<h2>6. Ne kadar süre saklıyoruz?</h2>
 <ul>
-  <li><strong>Hesap ve ilerleme verileri:</strong> hesabın durduğu sürece. Hesabını sildiğinde buluttaki ilerlemen, herkese açık profilin, arkadaş ID'n, arkadaşlıkların ve arkadaşlık isteklerin, gerçek takma adını ve e-posta adresini tutan özel kayıt, cihaz oturumu kaydın ve Firebase hesabın silinir; telefonundaki veriler de temizlenir. Apple ile giriş yaptıysan Apple izni de iptal edilir.</li>
+  <li><strong>Hesap ve ilerleme verileri:</strong> hesabın durduğu sürece. Hesabını sildiğinde buluttaki ilerlemen, herkese açık profilin, arkadaş ID'n, arkadaşlıkların ve arkadaşlık isteklerin, gerçek takma adını ve e-posta adresini tutan özel kayıt, cihaz oturumu kaydın, bildirim kaydın ve Firebase hesabın silinir; telefonundaki veriler de temizlenir. Apple ile giriş yaptıysan Apple izni de iptal edilir.</li>
   <li><strong>Cihaz oturumu kaydı:</strong> oturumunu internet bağlantın varken kapattığında ya da hesabını sildiğinde silinir; hesabını başka bir cihazda açtığında yerine yeni cihazın kaydı yazılır. Rastgele kurulum kimliği, uygulama telefonunda kurulu olduğu sürece telefonunda kalır.</li>
+  <li><strong>Bildirim kaydı:</strong> telefonunun bildirim adresi, arkadaşlık isteği bildirimini kapattığında (Premium üyelerde üyelik bittiğinde; telefonunun ayarlarından kapattıysan uygulamayı bir sonraki açışında), oturumunu internet bağlantın varken kapattığında ya da hesabını sildiğinde silinir. Bildirilen isteklerin kaydı hesabını sildiğinde silinir.</li>
   <li><strong>Kullanıcı bildirimleri ve isim yaptırımları:</strong> bildirimler ve varsa sana uygulanan isim yaptırımının kaydı, incelenip sonucu sana bildirilene kadar ve sonrasında, aynı kişinin tekrar tekrar bildirilmesini önlemek için makul bir süre saklanır; istersen silinir. Hesabını silmen, gönderdiğin ya da hakkında gönderilmiş bildirimleri ve isim yaptırımı kaydını hemen silmez.</li>
   <li><strong>Destek e-postaları:</strong> talebin çözülene kadar ve sonrasında makul bir süre; istersen silinir.</li>
   <li><strong>Satın alma kayıtları:</strong> Apple, Google ve RevenueCat, satın alma kayıtlarını kendi yasal ve mali yükümlülükleri gereği hesabın silinse de saklayabilir. RevenueCat'teki kaydının silinmesini e-postayla isteyebilirsin.</li>
   <li><strong>Analytics ve Crashlytics verileri:</strong> Google'ın belirlediği süreler boyunca; Analytics'teki kullanıcı düzeyindeki veriler en fazla 14 ay saklanır, sonrasında yalnızca toplu istatistikler kalır.</li>
 </ul>
 
-<h2>8. Hakların</h2>
+<h2>7. Hakların</h2>
 <p>KVKK'nın 11. maddesi uyarınca kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, işlenme amacını öğrenme, aktarıldığı kişileri bilme, eksik ya da yanlışsa düzeltilmesini, silinmesini ya da yok edilmesini isteme, otomatik sistemlerle analiz edilmesi sonucu aleyhine bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğradıysan zararın giderilmesini isteme haklarına sahipsin.</p>
 <p>Uygulamanın içinden yapabileceklerin:</p>
 <ul>
   <li>Takma adını ve avatarını değiştirmek: Profil sekmesi.</li>
   <li>Takma adını diğer kullanıcılardan gizlemek: Liderlik ekranı &gt; Türkiye sekmesi &gt; İsmimi gizle.</li>
   <li>Türkiye sıralamasından ayrılmak ve arkadaşlarını kaldırmak: Liderlik ekranı.</li>
-  <li>Kişiselleştirilmiş reklam iznini değiştirmek: 3. bölümdeki “Reklamlar” başlığına bak.</li>
+  <li>Kişiselleştirilmiş reklam iznini değiştirmek: 2. bölümdeki “Reklamlar” başlığına bak.</li>
   <li>Hesabını ve tüm verilerini silmek: Ayarlar &gt; Hesap Yönetimi &gt; Hesabımı Sil. Uygulamaya girmeden silme talebi ve ayrıntılar: <a href="destek.html#silme">Destek sayfası &gt; Hesabı silme</a>.</li>
 </ul>
 <p>Diğer talepler için <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a> adresine yazabilirsin. Talebini en geç 30 gün içinde yanıtlarız. Kişisel Verileri Koruma Kurulu'na şikâyette bulunma hakkın da vardır.</p>
 
-<h2>9. Çocuklar</h2>
+<h2>8. Çocuklar</h2>
 <p>Uygulama YDS ve benzeri sınavlara hazırlanan kişiler için tasarlanmıştır; 13 yaşından küçük çocuklara yönelik değildir ve bilerek 13 yaşından küçüklerin verilerini toplamayız. Böyle bir durumu fark edersen bize yaz, verileri sileriz.</p>
 
-<h2>10. Güvenlik</h2>
+<h2>9. Güvenlik</h2>
 <p>Uygulama ile sunucular arasındaki bağlantılar şifrelidir. Buluttaki verilere erişim, her kullanıcının yalnızca kendi verisini okuyup yazabileceği kurallarla sınırlıdır. Hiçbir sistem tamamen risksiz değildir; bir güvenlik sorunu fark edersen lütfen bize bildir.</p>
 
-<h2>11. Değişiklikler</h2>
+<h2>10. Değişiklikler</h2>
 <p>Bu politikayı uygulamadaki değişikliklere göre güncelleyebiliriz. Güncel sürüm her zaman bu sayfadadır; önemli değişiklikleri uygulamada da duyururuz. Sayfanın başındaki tarih son güncellemeyi gösterir.</p>
 
-<p class="note">Sorun ya da talep için: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a></p>
+<h2>11. Veri sorumlusu ve iletişim</h2>
+<p>Veri sorumlusu: Ali Duman<br>
+E-posta: <a href="mailto:onpointsoftewb@gmail.com">onpointsoftewb@gmail.com</a></p>
+<p>Gizlilikle ilgili her soru ve talep için bu adrese yazabilirsin. Uygulamada Ayarlar &gt; Destek &gt; Hata veya Fikir Bildir de aynı adrese açılır.</p>
 
 </main>
 </body>
